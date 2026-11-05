@@ -1,6 +1,6 @@
 cask "claude-profiles" do
-  version "0.1.0"
-  sha256 "fa7c7c558d13fb1693c94c0e63bd3b0ba523576998bd9ea125195a4bd2cffaee"
+  version "0.3.0"
+  sha256 "948f0dfeadb0194a45090d8324053e828233aed782cc83fdeb0d0898b8ef7d4f"
 
   url "https://github.com/maycuatroi1/claude-profiles/releases/download/v#{version}/Claude-Profiles-#{version}.zip"
   name "Claude Profiles"
